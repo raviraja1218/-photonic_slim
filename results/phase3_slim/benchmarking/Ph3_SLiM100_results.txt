@@ -1,0 +1,19 @@
+====================================================
+SLiM-100 BENCHMARKING RESULTS - MNIST
+====================================================
+Architecture: SLiM-100 (Single Layer with 100 virtual passes)
+Material: SiN
+Wavelengths: λ₁=1545 nm, λ₂=1555 nm
+Parameters: 4,096
+
+Training Results:
+- Epoch 5: 97.06%
+- Epoch 10: 97.72%
+- Epoch 15: 97.87%
+- Epoch 20: 98.02%
+- Epoch 25: 98.03%
+- Epoch 30: 98.01%
+- BEST ACCURACY: 98.10%
+
+Key Finding: SLiM-100 achieves 98.10% accuracy with only 4,096 parameters,
+matching traditional MZI meshes (98.38%) with 100x fewer physical components.

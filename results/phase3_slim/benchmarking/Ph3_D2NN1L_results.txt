@@ -1,0 +1,10 @@
+====================================================
+D2NN-1L BENCHMARKING RESULTS - MNIST
+====================================================
+Architecture: D2NN-1L (Single diffractive layer)
+Parameters: 4,096
+
+Best Accuracy: 89.81%
+Epoch achieved: 5
+
+Notes: Baseline single-layer diffractive network

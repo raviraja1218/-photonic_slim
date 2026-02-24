@@ -1,0 +1,9 @@
+{
+    "global_seed": 42,
+    "mzi_tests": 12345,
+    "mesh_tests": 67890,
+    "fidelity_tests": 13579,
+    "mnist_training": 24680,
+    "random_unitary_generation": 112233,
+    "decomposition_tests": 998877
+}

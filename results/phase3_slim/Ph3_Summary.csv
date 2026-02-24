@@ -1,0 +1,9 @@
+task,value,target
+Static SLiM-100 Accuracy,98.10%,>95%
+Recurrent SLiM-10 Accuracy,95.91%,>90%
+Recurrent SLiM-100 Accuracy,95.20%,>90%
+Optimal Wavelength Separation,40 nm,10-50 nm
+Best Material,LiNbO₃,-
+VRAM Usage (100 layers),0.27 GB,<3 GB
+Energy per MAC,9271.87 fJ/MAC,<100 fJ/MAC
+Parameters (100-layer model),"1,224,843",<2M

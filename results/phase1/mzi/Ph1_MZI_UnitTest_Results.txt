@@ -1,0 +1,90 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.19, pytest-9.0.2, pluggy-1.6.0 -- /home/raviraja/miniconda3/envs/photonic_slim/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /home/raviraja/projects/photonic_slim
+plugins: hydra-core-1.3.2, anyio-4.12.1, cov-7.0.0
+collecting ... collected 8 items
+
+tests/test_mzi_block.py::TestMZIBlock::test_initialization PASSED        [ 12%]
+tests/test_mzi_block.py::TestMZIBlock::test_matrix_unitarity PASSED      [ 25%]
+tests/test_mzi_block.py::TestMZIBlock::test_determinant FAILED           [ 37%]
+tests/test_mzi_block.py::TestMZIBlock::test_bar_state FAILED             [ 50%]
+tests/test_mzi_block.py::TestMZIBlock::test_cross_state FAILED           [ 62%]
+tests/test_mzi_block.py::TestMZIBlock::test_gradient_flow FAILED         [ 75%]
+tests/test_mzi_block.py::TestMZIBlock::test_parameter_sweep PASSED       [ 87%]
+tests/test_mzi_block.py::TestMZIBlock::test_reversible PASSED            [100%]
+
+=================================== FAILURES ===================================
+________________________ TestMZIBlock.test_determinant _________________________
+
+self = <test_mzi_block.TestMZIBlock object at 0x75014ed66c80>
+
+    def test_determinant(self):
+        """Test determinant property: det(T) = e^{i(θ+φ)}"""
+        theta, phi = 0.4, 0.9
+        mzi = MZIBlock(init_theta=theta, init_phi=phi)
+        T = mzi.get_transfer_matrix()
+        det = torch.det(T)
+>       expected = torch.exp(1j * (theta + phi))
+E       TypeError: exp(): argument 'input' (position 1) must be Tensor, not complex
+
+tests/test_mzi_block.py:35: TypeError
+_________________________ TestMZIBlock.test_bar_state __________________________
+
+self = <test_mzi_block.TestMZIBlock object at 0x75014ed66f50>
+
+    def test_bar_state(self):
+        """Test bar state: θ=0 should give transmission to same port"""
+        mzi = MZIBlock(init_theta=0.0, init_phi=0.0)
+        T = mzi.get_transfer_matrix()
+        # Bar state: input mode 0 should go to output mode 0 with magnitude 1
+>       assert abs(T[0,0]) > 0.99, "Bar state transmission too low"
+E       AssertionError: Bar state transmission too low
+E       assert tensor(0.) > 0.99
+E        +  where tensor(0.) = abs(tensor(0.+0.j))
+
+tests/test_mzi_block.py:44: AssertionError
+________________________ TestMZIBlock.test_cross_state _________________________
+
+self = <test_mzi_block.TestMZIBlock object at 0x75014ed67d60>
+
+    def test_cross_state(self):
+        """Test cross state: θ=π should give transmission to opposite port"""
+        mzi = MZIBlock(init_theta=np.pi, init_phi=0.0)
+        T = mzi.get_transfer_matrix()
+        # Cross state: input mode 0 should go to output mode 1 with magnitude 1
+>       assert abs(T[1,0]) > 0.99, "Cross state transmission too low"
+E       AssertionError: Cross state transmission too low
+E       assert tensor(4.3711e-08) > 0.99
+E        +  where tensor(4.3711e-08) = abs(tensor(4.3711e-08+0.j))
+
+tests/test_mzi_block.py:52: AssertionError
+_______________________ TestMZIBlock.test_gradient_flow ________________________
+
+self = <test_mzi_block.TestMZIBlock object at 0x75014ed67a90>
+
+    def test_gradient_flow(self):
+        """Test that gradients flow through both parameters"""
+        mzi = MZIBlock(trainable=True)
+        x = torch.ones(2, dtype=torch.complex64, requires_grad=True)
+    
+        # Forward pass
+        y = mzi(x)
+        loss = y.abs().sum()
+    
+        # Backward pass
+        loss.backward()
+    
+>       assert mzi.theta.grad is not None, "θ gradient is None"
+E       AssertionError: θ gradient is None
+E       assert None is not None
+E        +  where None = Parameter containing:\ntensor(0., requires_grad=True).grad
+E        +    where Parameter containing:\ntensor(0., requires_grad=True) = MZIBlock().theta
+
+tests/test_mzi_block.py:67: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_mzi_block.py::TestMZIBlock::test_determinant - TypeError: e...
+FAILED tests/test_mzi_block.py::TestMZIBlock::test_bar_state - AssertionError...
+FAILED tests/test_mzi_block.py::TestMZIBlock::test_cross_state - AssertionErr...
+FAILED tests/test_mzi_block.py::TestMZIBlock::test_gradient_flow - AssertionE...
+========================= 4 failed, 4 passed in 1.27s ==========================

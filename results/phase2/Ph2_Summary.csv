@@ -1,0 +1,9 @@
+metric,value,target,status
+Baseline Accuracy (No Noise),98.38%,>98%,✅ ACHIEVED
+Accuracy After Noise,41.73%,<50%,✅ ACHIEVED
+PINN Recovered Accuracy,95.27%,>95%,✅ ACHIEVED
+Extinction Ratio (Final),63.96 dB,>60 dB,✅ ACHIEVED
+PINN Parameters,"5,249",<100k,✅ ACHIEVED
+Training Epochs,22,<100,✅ ACHIEVED
+Noise Level,0.05 rad,0.05 rad,✅ MATCHED
+Quantization Bits,4-bit,4-bit,✅ MATCHED

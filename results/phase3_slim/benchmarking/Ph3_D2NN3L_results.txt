@@ -1,0 +1,10 @@
+====================================================
+D2NN-3L BENCHMARKING RESULTS - MNIST
+====================================================
+Architecture: D2NN-3L (Three diffractive layers)
+Parameters: 12,288
+
+Best Accuracy: 90.33%
+Epoch achieved: 5
+
+Notes: Multi-layer diffractive baseline

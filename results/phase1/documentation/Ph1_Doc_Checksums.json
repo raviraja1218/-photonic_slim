@@ -1,0 +1,22 @@
+{
+  "results/phase1/documentation/Ph1_Doc_GPU_Info.txt": "9a84d7bb20abd6024c9e1b70f7b8d714",
+  "results/phase1/documentation/Ph1_Doc_Random_Seeds.json": "00ae5e337b73c3cda02cd656371913e0",
+  "results/phase1/mesh/Ph1_Mesh_Validation.json": "30dd11e02d6e1dac2a7e949ca0680144",
+  "results/phase1/environment/Ph1_Env_Summary.json": "c8266bc56d54dd9d6d8602c74735d7a2",
+  "results/phase1/fidelity/Ph1_Fidelity_Stats_All.json": "1f368ee292b361f748844b76bda80a1a",
+  "results/phase1/fidelity/Ph1_Fidelity_Log_N2_100runs.csv": "62f6070da018f37c225eb6a41c500bb8",
+  "results/phase1/fidelity/Ph1_Fidelity_Log_N8_100runs.csv": "765e3eb26966d7d39f5265fcdde1a225",
+  "results/phase1/fidelity/Ph1_Fidelity_Log_N3_100runs.csv": "91225d238b3e0d846a553edfe89292b5",
+  "results/phase1/fidelity/Ph1_Fidelity_Log_N4_100runs.csv": "ff88746e99e3ed5eeabeb5a600806659",
+  "results/phase1/fidelity/Ph1_Fidelity_Stats_N8.json": "bf4d8bfdc3b47f6d6fb80ab732bfc854",
+  "results/phase1/mzi/Ph1_MZI_PhaseSpace.csv": "617780b3596a35a2364f9b7244393916",
+  "results/phase1/mzi/Ph1_MZI_Transmission_Curve.csv": "ea27ad6f2527491e6407fe144af20a98",
+  "results/phase1/mzi/Ph1_MZI_UnitTest_Results.txt": "eb91f4daf9fffd5e9e38bd0d90d243c7",
+  "results/phase1/mnist/Ph1_MNIST_Summary.json": "bf0314096bfbb2b867c0279b7e8cc1ea",
+  "results/phase1/mnist/run_20260217_195134/best_model.pt": "fac34888b345f3d307c67651d2fcf847",
+  "results/phase1/mnist/run_20260217_195134/confusion_matrix.png": "f6d1d2fa1838568da12477364103eb01",
+  "results/phase1/mnist/run_20260217_195134/learning_curves.pdf": "20a51c91d11170822f43d038121deb88",
+  "results/phase1/mnist/run_20260217_195134/results.json": "ffa37b3c62731f478c012695235e2134",
+  "results/phase1/mnist/run_20260217_195134/learning_curves.png": "2fa4e8373559c2f87cfcac4926a67a8d",
+  "results/phase1/mnist/run_20260217_195134/confusion_matrix.pdf": "1ac809c31521be1eced15df32914ca81"
+}

@@ -1,0 +1,7 @@
+configuration,accuracy_percent
+No PINN (Noise only),41.73
+Basic PINN (50%),50.29
+5-Stage PINN (74%),74.8
+Teacher-Student (91%),91.55
+Final PINN (95%),95.27
+Ideal (No noise),98.38

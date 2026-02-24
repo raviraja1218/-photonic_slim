@@ -1,0 +1,5 @@
+configuration,accuracy
+No PINN (Noise only),41.79
+Basic PINN (MSE),66.56
+Improved PINN,0.0
+Ideal (No noise),98.38

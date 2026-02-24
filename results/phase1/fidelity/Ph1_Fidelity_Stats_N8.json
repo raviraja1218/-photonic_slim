@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-17T18:22:36.455784",
+  "N": 8,
+  "num_matrices": 100,
+  "mean_fidelity": 0.09859566027298569,
+  "median_fidelity": 0.0932147167623043,
+  "std_fidelity": 0.04962198165831268,
+  "min_fidelity": 0.0059296488761901855,
+  "max_fidelity": 0.24630682170391083,
+  "mean_error": 3.984589138031006,
+  "median_error": 3.9988423585891724,
+  "max_error": 4.403514862060547,
+  "fidelity_gt_9999": 0.0,
+  "fidelity_gt_99999": 0.0
+}

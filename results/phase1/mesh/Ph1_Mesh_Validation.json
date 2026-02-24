@@ -1,0 +1,32 @@
+{
+  "4": {
+    "parameters": 16,
+    "expected_parameters": 12,
+    "path_length": 2,
+    "unitarity_error": 5.743474957853323e-07
+  },
+  "8": {
+    "parameters": 64,
+    "expected_parameters": 56,
+    "path_length": 4,
+    "unitarity_error": 1.570823542351718e-06
+  },
+  "16": {
+    "parameters": 256,
+    "expected_parameters": 240,
+    "path_length": 8,
+    "unitarity_error": 5.586542556557106e-06
+  },
+  "32": {
+    "parameters": 1024,
+    "expected_parameters": 992,
+    "path_length": 16,
+    "unitarity_error": 1.4848880709905643e-05
+  },
+  "64": {
+    "parameters": 4096,
+    "expected_parameters": 4032,
+    "path_length": 32,
+    "unitarity_error": 4.0986924432218075e-05
+  }
+}

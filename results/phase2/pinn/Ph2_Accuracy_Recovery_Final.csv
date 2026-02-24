@@ -1,0 +1,4 @@
+scenario,accuracy_percent
+1. Baseline (No Noise),16.80
+2. With Noise Only,18.36
+3. PINN Compensated,16.85

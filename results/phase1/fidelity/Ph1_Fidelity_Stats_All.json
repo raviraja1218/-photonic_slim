@@ -1,0 +1,46 @@
+{
+  "2": {
+    "mean_fidelity": 0.528356336671859,
+    "median_fidelity": 0.5359370112419128,
+    "std_fidelity": 0.302942959236662,
+    "min_fidelity": 0.022389104589819908,
+    "max_fidelity": 0.9990476369857788,
+    "mean_error": 1.6122410434484482,
+    "max_error": 2.660290241241455,
+    "fidelity_gt_9999": 0.0,
+    "fidelity_gt_99999": 0.0
+  },
+  "3": {
+    "mean_fidelity": 0.36232208855450154,
+    "median_fidelity": 0.344460666179657,
+    "std_fidelity": 0.17426593420546338,
+    "min_fidelity": 0.03606104478240013,
+    "max_fidelity": 0.8927817344665527,
+    "mean_error": 2.302491911649704,
+    "max_error": 3.0477516651153564,
+    "fidelity_gt_9999": 0.0,
+    "fidelity_gt_99999": 0.0
+  },
+  "4": {
+    "mean_fidelity": 0.2507190348766744,
+    "median_fidelity": 0.2300679311156273,
+    "std_fidelity": 0.14479137286469032,
+    "min_fidelity": 0.0066695306450128555,
+    "max_fidelity": 0.7947964072227478,
+    "mean_error": 2.7781690692901613,
+    "max_error": 3.7867772579193115,
+    "fidelity_gt_9999": 0.0,
+    "fidelity_gt_99999": 0.0
+  },
+  "8": {
+    "mean_fidelity": 0.12250477604568005,
+    "median_fidelity": 0.11323728039860725,
+    "std_fidelity": 0.06296763274714333,
+    "min_fidelity": 0.018872680142521858,
+    "max_fidelity": 0.3735705316066742,
+    "mean_error": 3.9768113803863527,
+    "max_error": 4.383970737457275,
+    "fidelity_gt_9999": 0.0,
+    "fidelity_gt_99999": 0.0
+  }
+}

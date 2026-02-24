@@ -1,0 +1,21 @@
+{
+    "loss_configuration": {
+        "primary_loss": "Combined Physics-Informed Loss",
+        "data_loss": "MSE(intensity_pred, intensity_target)",
+        "physics_loss": "||∇²T + Q/κ||²",
+        "lambda_physics": 0.1,
+        "formula": "L_total = L_data + 0.1 * L_physics"
+    },
+    "temperature_grid": {
+        "dimensions": "8×8",
+        "source": "Reshaped from 64 compensated phases",
+        "heat_source_Q": 0.1,
+        "thermal_conductivity_kappa": 1.0
+    },
+    "training_info": {
+        "epochs": 100,
+        "batch_size": 256,
+        "optimizer": "Adam",
+        "learning_rate": 0.001
+    }
+}

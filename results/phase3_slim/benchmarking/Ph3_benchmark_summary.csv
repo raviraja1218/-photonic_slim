@@ -1,0 +1,5 @@
+architecture,best_accuracy,parameters,epochs,notes
+SLiM-100,98.10,4096,25,Single layer with 100 virtual passes
+D2NN-1L,89.81,4096,5,Single diffractive layer
+D2NN-3L,90.33,12288,5,Three diffractive layers
+MZI-64,96.90,4032,19,Partial result before crash

@@ -1,0 +1,4 @@
+Baseline: 98.38%
+Noise Only: 41.63%
+Basic PINN: 66.63%
+Improved PINN: 67.27%

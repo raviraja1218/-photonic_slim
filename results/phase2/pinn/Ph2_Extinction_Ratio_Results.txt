@@ -1,0 +1,4 @@
+Ideal: 27.87 dB
+Noise only: 15.53 dB
+Basic PINN: 27.93 dB
+Improved PINN: 28.22 dB

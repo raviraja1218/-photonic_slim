@@ -1,0 +1,5 @@
+scenario,accuracy_percent
+Phase1_Baseline,96.18
+No Noise (Ideal),96.18
+Noise Only,55.68
+PINN Compensated,66.71

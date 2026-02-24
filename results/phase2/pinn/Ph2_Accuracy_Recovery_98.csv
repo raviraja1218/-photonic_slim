@@ -1,0 +1,4 @@
+scenario,accuracy
+Baseline (No Noise),98.38
+Noise Only,41.79
+PINN Compensated,66.56

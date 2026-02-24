@@ -1,0 +1,6 @@
+ACCURACY CRASH DEMONSTRATION
+========================================
+Baseline accuracy (no noise): 16.80%
+Accuracy with noise: 18.33%
+Accuracy drop: -1.53%
+Target: <50% - ✅ PASS

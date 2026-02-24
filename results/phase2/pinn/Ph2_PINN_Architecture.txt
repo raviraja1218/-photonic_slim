@@ -1,0 +1,46 @@
+================================================
+PINN ARCHITECTURE SPECIFICATION
+================================================
+
+Model Name: ProperPINN
+Total Parameters: 82,497
+
+LAYER STRUCTURE:
+---------------
+Input Layer: 64 nodes (target phases)
+
+Hidden Layer 1: 128 nodes
+  - Linear(64 → 128)
+  - ReLU activation
+
+Hidden Layer 2: 256 nodes
+  - Linear(128 → 256)
+  - ReLU activation
+
+Hidden Layer 3: 128 nodes
+  - Linear(256 → 128)
+  - ReLU activation
+
+Output Layer: 64 nodes
+  - Linear(128 → 64)
+  - Tanh activation (scaled to [0, 2π])
+
+Learnable Parameters:
+  - scale: 3.14159 (initial)
+  - All weights initialized with Xavier uniform
+
+Training Configuration:
+----------------------
+Optimizer: Adam
+Learning Rate: 0.005 (with cosine annealing)
+Batch Size: 256
+Training Samples: 20,000
+Validation Samples: 5,000
+Loss Function: ER_loss + 0.1 * MSE_loss
+
+Performance:
+-----------
+Best Validation ER: 64.43 dB
+Training Time: ~11 min per epoch
+Epochs to Target: 2 (first hit 60+ dB)
+================================================

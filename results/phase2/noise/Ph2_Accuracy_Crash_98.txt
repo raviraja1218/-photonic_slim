@@ -1,0 +1,4 @@
+Baseline accuracy: 98.38%
+With noise: 41.76%
+Drop: 56.62%
+Target <50%: ✅ PASS
